@@ -1,0 +1,65 @@
+/* Waybar - Catppuccin Mocha, barre flottante en "pilules" */
+* {
+  font-family: "JetBrains Mono", "Font Awesome 7 Free", "Font Awesome 6 Free", sans-serif;
+  font-size: 13px;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+}
+
+window#waybar {
+  background: transparent;
+  color: #cdd6f4;
+}
+
+#workspaces,
+#mode,
+#clock,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#battery,
+#tray {
+  background: rgba(30, 30, 46, 0.92);
+  border-radius: 12px;
+  padding: 0 14px;
+  margin: 2px 0;
+}
+
+#workspaces { padding: 0 6px; }
+
+#workspaces button {
+  color: #6c7086;
+  padding: 0 8px;
+  background: transparent;
+  border-radius: 10px;
+}
+
+#workspaces button.focused {
+  color: #1e1e2e;
+  background: #89b4fa;
+}
+
+#workspaces button.urgent {
+  color: #1e1e2e;
+  background: #f38ba8;
+}
+
+#workspaces button:hover {
+  background: #313244;
+  color: #cdd6f4;
+}
+
+#mode { color: #f9e2af; }
+#clock { color: #cdd6f4; font-weight: bold; }
+#pulseaudio { color: #89b4fa; }
+#network { color: #a6e3a1; }
+#network.disconnected { color: #f38ba8; }
+#cpu { color: #f9e2af; }
+#memory { color: #cba6f7; }
+#battery { color: #94e2d5; }
+#battery.warning { color: #f9e2af; }
+#battery.critical { color: #f38ba8; }
+#tray > .passive { -gtk-icon-effect: dim; }
+#tray > .needs-attention { -gtk-icon-effect: highlight; }

@@ -1,0 +1,14 @@
+# zathura - thème Catppuccin Mocha
+set default-bg "#1e1e2e"
+set default-fg "#cdd6f4"
+set statusbar-bg "#313244"
+set statusbar-fg "#cdd6f4"
+set inputbar-bg "#1e1e2e"
+set inputbar-fg "#cdd6f4"
+set highlight-color "#f9e2af"
+set highlight-active-color "#f38ba8"
+set selection-clipboard clipboard
+# Ctrl+r inverse les couleurs du document (lecture de nuit)
+set recolor false
+set recolor-lightcolor "#1e1e2e"
+set recolor-darkcolor "#cdd6f4"
